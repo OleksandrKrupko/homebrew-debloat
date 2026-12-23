@@ -1,10 +1,10 @@
 class Debloat < Formula
   desc "Console util to toggle macOS launchd services and the Spotlight index (frees RAM)"
   homepage "https://github.com/OleksandrKrupko/mac-os-debloat"
-  url "https://github.com/OleksandrKrupko/mac-os-debloat/archive/refs/tags/v0.14.3.tar.gz"
-  sha256 "1ced97059fc5b502bce86838089fd93748c359bce0d275bbd5decfbe8928309c"
+  url "https://github.com/OleksandrKrupko/mac-os-debloat/archive/refs/tags/v0.14.4.tar.gz"
+  sha256 "f86272a1d3446f7215db56ba7fe82ae2d17ffc90952d6ade9b8d6e279caaf3f8"
   license "MIT"
-  version "0.14.3"
+  version "0.14.4"
 
   depends_on :macos
 
@@ -13,6 +13,6 @@ class Debloat < Formula
   end
 
   test do
-    assert_match "0.14.3", shell_output("#{bin}/debloat --version")
+    assert_match "0.14.4", shell_output("#{bin}/debloat --version")
   end
 end
